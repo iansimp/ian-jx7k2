@@ -299,4 +299,3 @@ if (hostedApply) {
   window.addEventListener('focus', () => void refreshApplyStatuses());
   window.setInterval?.(() => { if (!document.hidden) void refreshApplyStatuses(); }, 45000);
 }
-
